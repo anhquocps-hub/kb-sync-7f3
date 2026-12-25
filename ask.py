@@ -22,7 +22,7 @@ client = genai.Client(api_key=os.environ["API_KEY"], http_options=types.HttpOpti
 question = sys.argv[1] if len(sys.argv) > 1 else "How do I add a YouTube video?"
 
 response = client.models.generate_content(
-    model=os.environ.get("MODEL", "gemini-3.8-flash"),
+    model=os.environ.get("MODEL", "gemini-3.6-flash"),
     contents=question,
     config=types.GenerateContentConfig(
         system_instruction=SYSTEM_PROMPT,
