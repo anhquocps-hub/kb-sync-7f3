@@ -12,7 +12,8 @@ import scraper
 import uploader
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s", stream=sys.stdout)
-logging.getLogger("httpx").setLevel(logging.WARNING)
+for name in ("httpx", "httpx2"):
+    logging.getLogger(name).setLevel(logging.WARNING)
 log = logging.getLogger("optibot")
 
 OUTPUT_DIR = Path("articles")
