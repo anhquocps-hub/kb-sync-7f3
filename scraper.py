@@ -88,13 +88,13 @@ def to_markdown(article):
     body = markdownify(clean_html(article["body"]), heading_style="ATX", bullets="-")
     body = body.replace("\xa0", " ")
 
-    # Lặp lại link dưới mỗi heading cấp 2, để đoạn nào được tìm thấy cũng có nguồn
+    # Lặp lại link dưới mỗi heading cấp 2 và 3, để đoạn nào được tìm thấy cũng có nguồn
     lines, in_code = [], False
     for line in body.splitlines():
         if line.startswith("```"):
             in_code = not in_code
         lines.append(line if in_code else line.rstrip())
-        if line.startswith("## ") and not in_code:
+        if line.startswith(("## ", "### ")) and not in_code:
             lines += ["", url_line, ""]
 
     text = f"# {article['title']}\n\n{url_line}\n\n" + "\n".join(lines)
