@@ -29,7 +29,7 @@ docker run --rm -e API_KEY=... mini-bot main.py
 - **Logs:** files embedded, chunks embedded, and added/updated/skipped/failed. The chunk count is an estimate because the API does not return it.
 
 ## Daily job
-GitHub Actions runs the container at 02:17 UTC: [job logs](https://github.com/anhquocps-hub/kb-sync-7f3/actions/workflows/daily.yml). GitHub may ask you to sign in to see the full log. [First cloud run](https://github.com/anhquocps-hub/kb-sync-7f3/actions/runs/51744710628), after an initial local upload of 40 articles:
+GitHub Actions runs the container at 06:47 UTC: [job logs](https://github.com/anhquocps-hub/kb-sync-7f3/actions/workflows/daily.yml). GitHub may ask you to sign in to see the full log. [First cloud run](https://github.com/anhquocps-hub/kb-sync-7f3/actions/runs/51744710628), after an initial local upload of 40 articles:
 ```text
 scraped=40
 added=0 updated=0 skipped=40 failed=0
